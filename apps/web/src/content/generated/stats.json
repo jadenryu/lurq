@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T16:28:39.875Z",
+  "generatedAt": "2026-11-30T20:28:42.495Z",
   "source": "live",
   "dataAsOf": "2026-09-22T06:00:58.813Z",
   "packages": 50000,
@@ -20,11 +20,11 @@
     "weeksLive": 22
   },
   "lastSync": {
-    "startedAt": "2026-11-29T06:02:25.922Z",
-    "finishedAt": "2026-11-29T07:02:27.165Z",
+    "startedAt": "2026-11-30T06:00:58.503Z",
+    "finishedAt": "2026-11-30T07:02:56.585Z",
     "packagesSeen": 0,
     "packagesUpdated": 0,
     "status": "failed"
   },
-  "syncDays": 136
+  "syncDays": 137
 }
