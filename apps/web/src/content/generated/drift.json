@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T20:28:41.567Z",
+  "generatedAt": "2026-12-02T04:52:11.542Z",
   "source": "lurq index: package_versions joined to packages",
   "reproduce": "npx tsx scripts/gen-drift.ts",
   "cutoffs": [
