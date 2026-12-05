@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:16:47.845Z",
+  "generatedAt": "2026-12-05T16:31:45.277Z",
   "source": "live",
   "sources": [
     {
@@ -69,10 +69,10 @@
   "stacksResolved": 15,
   "stacksHeld": 15,
   "apiSurfaces": 41183,
-  "syncDays": 141,
+  "syncDays": 142,
   "firstSyncAt": "2026-07-15T06:01:10.236Z",
   "lastSync": {
-    "finishedAt": "2026-12-04T07:03:10.822Z",
+    "finishedAt": "2026-12-05T07:03:22.130Z",
     "packagesSeen": 0,
     "status": "failed"
   }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:16:47.845Z",
+  "generatedAt": "2026-12-05T16:31:45.277Z",
   "source": "live",
   "dataAsOf": "2026-09-22T06:00:58.813Z",
   "packages": 50000,
@@ -16,15 +16,15 @@
     "latestVersion": "0.1.9",
     "publishedVersions": 19,
     "firstPublishedAt": "2026-06-23T19:08:53.750Z",
-    "downloadsSincePublish": 4172,
+    "downloadsSincePublish": 4173,
     "weeksLive": 23
   },
   "lastSync": {
-    "startedAt": "2026-12-04T06:03:30.437Z",
-    "finishedAt": "2026-12-04T07:03:10.822Z",
+    "startedAt": "2026-12-05T06:01:38.649Z",
+    "finishedAt": "2026-12-05T07:03:22.130Z",
     "packagesSeen": 0,
     "packagesUpdated": 0,
     "status": "failed"
   },
-  "syncDays": 141
+  "syncDays": 142
 }
