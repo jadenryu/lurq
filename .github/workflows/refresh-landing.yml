@@ -1,4 +1,9 @@
-# Refreshes every generated artifact the landing page renders, once a day.
+# Refreshes every generated artifact the landing page renders, once a week.
+#
+# WEEKLY, NOT DAILY. Each commit here redeploys apps/web, and every Vercel
+# deployment starts with an EMPTY ISR cache. A daily commit therefore re-rendered
+# all ~40k /npm and /mcp pages daily, defeating their weekly revalidate: 792K ISR
+# writes against a 200K Hobby cap, and Vercel paused the site (Dec 2026).
 #
 # The page is static content read at build time, not a live query, so no visitor
 # ever touches the database no matter how much traffic it gets. The tradeoff is
@@ -26,7 +31,7 @@ on:
     # clears it by 90 minutes. lurq-discover writes every 15 minutes all day
     # (railway.discover.json), so there is no quiet window to aim for; the only
     # thing worth avoiding is reading the index while the bulk write is running.
-    - cron: '30 7 * * *'
+    - cron: '30 7 * * 1'
   workflow_dispatch:
 
 jobs:
